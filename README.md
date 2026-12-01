@@ -57,7 +57,7 @@ jupyter notebook
 Open the notebook and run the cells from top to bottom.
 
 ## Report
-See [report.pdf](report.pdf) for the full analysis.
+See Supply_Chain_Performance_Report.pdf](report.pdf) for the full analysis.
 
 ## Author
 Nihar Mankar | [LinkedIn](https://www.linkedin.com/in/niharmankar/)
